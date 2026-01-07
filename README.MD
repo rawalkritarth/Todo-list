@@ -1,3 +1,6 @@
+## 🔗 Live Demo
+https://rawalkritarth.github.io/Todo-list/
+
 # To-Do List Web App
 
 A simple, interactive **To-Do List** web application built with **HTML, CSS, and JavaScript**. It allows you to add, mark as completed, and delete tasks. The tasks are stored in the browser's **localStorage**, so they persist even after refreshing the page.
